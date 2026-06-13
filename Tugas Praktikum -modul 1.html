@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+        <!--Judul Halaman web HTML-->
+        <title>Formulir Pendaftaran Mahasiswa Baru</title>
+
+    </head>
+    
+
+    <body style="background-color: whitesmoke; margin: 20px; font-family: Arial, sans-serif;">
+    
+        <!--Judul Halaman-->
+        <h1 style="text-align: center; color: burlywood">Formulir Pendaftaran Mahasiswa Baru</h1>
+        
+        <!--Logo Kampus-->
+        <img src="https://assets.siakadcloud.com/uploads/stitekbontang/logoaplikasi/1408.jpg"alt="Logo STITEK Bontang"
+         width="130" style="display: block; margin: auto;"><br>
+
+        <!--Form Pendaftaran Mahasiswa-->
+        <form action="submit" method="post">
+
+            <!--Data Diri-->
+            <fieldset>
+                <legend>Data Diri</legend>
+
+                <label for="nama">Nama Lengkap:</label><br>
+                <input type="text" id="nama" name="nama"placeholder="Masukkan nama lengkap"style="width: 100%; padding: 8px; margin-top: 5px;
+                margin-bottom: 10px; box-sizing: border-box;"required><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" placeholder="Masukkan Email"style="width: 100%; padding: 8px; margin-top: 5px;
+                margin-bottom: 10px; box-sizing: border-box;"required> <br>
+
+                <label for="jenis_kelamin">Jenis Kelamin :</label><br>
+                <input type="radio" id="laki-laki" name="jenis_kelamin" value="laki-laki"required>
+                <label for="laki-laki">Laki-laki</label><br>
+                <input type="radio" id="perempuan" name="jenis_kelamin" value="perempuan"required>
+                <label for="perempuan">Perempuan</label><br>
+
+                <label for="alamat">Alamat :</label><br>
+                <textarea id="alamat" name="alamat" placeholder="Masukkan alamat lengkap" style="width: 100%; padding: 8px; margin-top: 5px;
+                margin-bottom: 10px; box-sizing: border-box;"required></textarea><br>
+
+            </fieldset><br>
+
+            <!--Pilihan Hobi-->
+            <fieldset>
+                <legend>Pilihan Hobi</legend>
+
+                <label for="hobi">Hobi :</label><br>
+                <input type="checkbox" id="membaca" name="hobi" value="Membaca">
+                <label for="membaca">Membaca</label><br>
+
+                <input type="checkbox" id="olahraga" name="hobi" value="Olahraga">
+                <label for="olahraga">Olahraga</label><br>
+
+                <input type="checkbox" id="musik" name="hobi" value="Musik">
+                <label for="musik">Musik</label><br>
+
+             </fieldset><br>
+
+             <!--Pilihan Jurusan-->
+            <fieldset>
+                <legend>Pilihan Jurusan</legend>
+
+                    <label for="jurusan">Jurusan :</label><br>
+                    <select id="jurusan" name="jurusan" style="width: 100%; padding: 8px; margin-top: 5px; margin-bottom: 10px;
+                    box-sizing: border-box;" required>
+                        <option value="">--Pilihan Jurusan--</option>
+                        <option value="SI">Sistem Informasi</option>
+                        <option value="TI">Teknik Informatika</option>
+                        <option value="TE">Teknik Elektro</option>
+                        <option value="TIN">Teknik Indutri</option>
+                        <option value="TL">Teknik Lingkungan</option>
+                        <option value="BISDIG">Bisnis Digital</option>
+                    </select><br><br>
+
+             </fieldset><br>
+
+             <!--Kirim Formulir-->
+            <input type="submit" value="kirim"><br>
+
+            <!--Link Informasi Kampus-->
+            <p>Untuk informasi lebih lanjut silahkan kunjungi :
+                <a href="https://stitek.ac.id/">Website STITEK Bontang</a>
+            </p>
+
+    </body>
+</html>
